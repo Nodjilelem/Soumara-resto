@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu - Restaurant Soumara</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .bg-lightblue {
+      background-color: #4da6ff !important; /* Bleu clair */
+    }
+    .menu-card {
+      height: 300px; /* hauteur fixe */
+      color: white;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .menu-overlay {
+      background: rgba(0,0,0,0.5); /* effet sombre pour que le texte soit lisible */
+      padding: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-lightblue fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Soumara</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <header class="py-5 bg-lightblue text-white text-center mt-5">
+    <h1>Notre Menu</h1>
+    <p class="lead">Découvrez nos plats préparés avec passion</p>
+  </header>
+
+  <!-- Menu Cards -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Plat 1 -->
+        <div class="col-12 col-md-4">
+          <div class="menu-card" style="background-image: url('assets/img/plat 1.jpg');">
+            <div class="menu-overlay">
+              <h5 class="card-title">Poulet Yassa</h5>
+              <p>Recette traditionnelle au goût inoubliable.</p>
+              <p class="fw-bold">12000Fcfa</p>
+            </div>
+          </div>
+        </div>
+        <!-- Plat 2 -->
+        <div class="col-12 col-md-4">
+          <div class="menu-card" style="background-image: url('assets/img/plat 2.jpg');">
+            <div class="menu-overlay">
+              <h5 class="card-title">Poisson Grillé</h5>
+              <p>Fraîcheur et saveur au rendez-vous.</p>
+              <p class="fw-bold">15000Fcfa</p>
+            </div>
+          </div>
+        </div>
+        <!-- Plat 3 -->
+        <div class="col-12 col-md-4">
+          <div class="menu-card" style="background-image: url('assets/img/plat 3.jpg');">
+            <div class="menu-overlay">
+              <h5 class="card-title">Tiep Bou Dien</h5>
+              <p>Le célèbre plat Lybanais au Tchad à déguster chez nous.</p>
+              <p class="fw-bold">14000</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-lightblue text-white text-center py-4 mt-5">
+    <p class="mb-0">© 2025 Restaurant Soumara - Tous droits réservés</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

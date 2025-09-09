@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Soumara</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS personnalisé -->
+  <style>
+    /* Couleur principale bleu clair */
+    :root {
+      --main-blue: #3498db; /* Bleu clair */
+    }
+
+    /* Hero Section avec image de fond */
+    .hero-section {
+      background: url('assets/img/hero.jpg') center/cover no-repeat;
+      height: 100vh;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--main-blue) !important;
+    }
+
+    .navbar-brand, 
+    .nav-link {
+      color: white !important;
+    }
+
+    .nav-link.active {
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    /* Section À propos */
+    .about-section {
+      position: relative;
+      background: url('assets/img/about.jpg') center/cover no-repeat;
+      color: white;
+    }
+
+    .about-overlay {
+      background: rgba(52, 152, 219, 0.7); /* Bleu clair transparent */
+      padding: 60px 30px;
+      border-radius: 10px;
+    }
+
+    /* Bouton principal */
+    .btn-primary {
+      background-color: var(--main-blue);
+      border-color: var(--main-blue);
+    }
+
+    .btn-primary:hover {
+      background-color: #2c80b4;
+      border-color: #2c80b4;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--main-blue);
+    }
+
+    /* Cartes Spécialités (gardent couleur d'avant) */
+    .special-card {
+      height: 250px;
+      color: white;
+      background-size: cover;
+      background-position: center;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .special-overlay {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Soumara</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section text-white text-center d-flex align-items-center justify-content-center">
+    <div>
+      <h1 class="display-3 fw-bold">Bienvenue au Restaurant Soumara</h1>
+      <p class="lead">Un voyage culinaire au cœur des saveurs africaines</p>
+      <a href="menu.html" class="btn btn-primary btn-lg">Voir le menu</a>
+    </div>
+  </header>
+
+  <!-- Section Présentation -->
+  <section class="py-5 about-section">
+    <div class="container text-center">
+      <div class="about-overlay">
+        <h2 class="mb-4">À propos de nous</h2>
+        <p class="lead">Le Restaurant Soumara vous accueille avec une cuisine authentique et des plats préparés avec passion. Notre objectif est de partager un moment convivial autour de saveurs uniques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Spécialités -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Nos Spécialités</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="special-card" style="background-image: url('assets/img/plat 1.jpg');">
+            <div class="special-overlay">
+              <h5 class="card-title">Poulet Yassa</h5>
+              <p>Recette traditionnelle au goût inoubliable.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="special-card" style="background-image: url('assets/img/plat 2.jpg');">
+            <div class="special-overlay">
+              <h5 class="card-title">Poisson Grillé</h5>
+              <p>Fraîcheur et saveur au rendez-vous.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="special-card" style="background-image: url('assets/img/plat 3.jpg');">
+            <div class="special-overlay">
+              <h5 class="card-title">Tiep Bou Dien</h5>
+              <p>Le célèbre plat Lybien au Tchad à déguster chez nous.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-white text-center py-4 mt-5">
+    <p class="mb-0">© 2025 Restaurant Soumara - Tous droits réservés</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
